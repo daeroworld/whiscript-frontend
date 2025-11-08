@@ -1,6 +1,8 @@
-import H1 from "../../atoms/h1";
+import Text from "../../atoms/text";
+
 import Logo from "../../atoms/logo";
 import Link from "next/link";
+
 
 export default function NavLogo() {
   return (
@@ -8,7 +10,9 @@ export default function NavLogo() {
         <Link href="/">
             <Logo/>
         </Link>
-        <H1></H1>
+        <Text variant='h1'className='title' >
+          자막 자동 생성기
+        </Text>
         </div>
   );
 }
