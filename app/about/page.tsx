@@ -2,14 +2,13 @@
 
 export default function AboutPage() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        
+ <main className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
+  <section className="w-full max-w-3xl py-32 px-16 bg-white dark:bg-black">
         {/* Hero Section */}
         <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left mb-16">
-          <h1 className="max-w-x text-4xl font-bold leading-tight tracking-tight text-black dark:text-zinc-50">
+          <h2 className="max-w-x text-4xl font-bold leading-tight tracking-tight text-black dark:text-zinc-50">
             "손가락의 건강과 시간을 보호하는 가치를 추구합니다."
-          </h1>
+          </h2>
           
           <p className="max-w-x text-xl leading-8 text-zinc-600 dark:text-zinc-400">
             — 현실주의자
@@ -135,7 +134,7 @@ export default function AboutPage() {
                 Q: 버그가 있으면 어떡하죠?
               </p>
               <p className="text-lg text-zinc-600 dark:text-zinc-400">
-                A: 그것은 버그가 아니라 기능입니다.
+                A: 버그가 아니라 기능입니다.
               </p>
             </div>
 
@@ -165,11 +164,11 @@ export default function AboutPage() {
             "자막을 오래 응시하면, 자막도 당신을 응시한다."
           </p>
           <p className="text-sm text-zinc-400 dark:text-zinc-600 mt-2">
-            "- 니체"
+            - 니체 -
           </p>
         </div>
 
-      </main>
-    </div>
+  </section>
+</main>
   )
 }
