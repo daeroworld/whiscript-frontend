@@ -1,7 +1,7 @@
 import Footer from "../organisms/footer"
 import Header from "../organisms/header"
 
-export default function Root({
+export default function RootLayout({
   children,
 }: {
   children: React.ReactNode
@@ -12,9 +12,9 @@ export default function Root({
           <Header></Header>
 
           {/* Main Content */}
-          <main className="flex-1 bg-gray-50">
+          
             {children}
-          </main>
+      
 
           {/* Footer */}
           <Footer></Footer>
